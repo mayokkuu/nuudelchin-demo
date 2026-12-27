@@ -5,7 +5,7 @@ const PALS=[{plain:true,deel:'#4fb3e8',trim:'#fff',sash:'#fff',hair:'#3a2a28',ha
 const SCENES=[
  {t:()=>`Багш: «${S.name}, монгол хэл 48 оноо.»`,d:(c,w,h,t)=>classScene(c,w,h,t)},
  {t:'«Bro! Чи монгол хэл дээрээ хэд авсан бэ?!»',d:(c,w,h,t)=>yardScene(c,w,h,t,1),b:'Ээ... би...'},
- {t:'«Монгол хэл надад хэрэгүй ээ. Би удхгүй Америк явнаа!»',d:(c,w,h,t)=>yardScene(c,w,h,t,0)},
+ {t:'«Монгол хэл надад хэрэггүй ээ. Би удахгүй Америк явна аа!»',d:(c,w,h,t)=>yardScene(c,w,h,t,0)},
  {t:()=>`Тэр шөнө ${S.name} унтаж байлаа.`,d:(c,w,h,t)=>bedroom(c,w,h,t,0)},
  {t:'Гэтэл өрөөний цаг ухарч, эд зүйлс нь агаарт хөөрч эхлэв...',d:(c,w,h,t)=>bedroom(c,w,h,t,clamp(t/1.6,0,1))},
  {t:'Ер бусын үзэгдэл болов!',d:boltScene},
